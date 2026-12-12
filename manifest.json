@@ -1,0 +1,19 @@
+{
+  "name": "SPIKE ROOMS — hard platformer",
+  "short_name": "Spike Rooms",
+  "description": "Level Devil jaisa bahut hard platformer. Ek hit me maut. Koi troll nahi, sirf skill.",
+  "lang": "hi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#06080f",
+  "theme_color": "#06080f",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
